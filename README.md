@@ -1,4 +1,4 @@
-# Azure Infrastructure Starter — Terraform
+# Azure Infrastructure Starter : Terraform
 
 > **Production-ready Azure VM deployment with modular Terraform.**  
 > Deploys a complete network stack + Linux VM in under 5 minutes.
