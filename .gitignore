@@ -1,0 +1,15 @@
+# Terraform state — never commit these
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Secrets
+terraform.tfvars
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
